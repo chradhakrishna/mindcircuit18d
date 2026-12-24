@@ -15,17 +15,16 @@
 	</properties>
 
 <distributionManagement>
-    <repository>
-        <id>batch18d-release</id>
-        <name>Nexus Release Repository</name>
-        <url>http://44.222.157.28:8081/repository/batch18d-release/</url>
-    </repository>
-	<repository>
-        <id>batch18d-release</id>
-        <name>Nexus snapshot Repository</name>
-        <url>http://44.222.157.28:8081/repository/batch18d-snapshot/</url>
-    </repository>
-</distributionManagement>
+		 <snapshotRepository>
+		    <id>NexusRepo</id>
+		    <url>http://44.192.55.163:8081/repository/batch18d-repo-snapshot/</url>
+		 </snapshotRepository>
+		
+		<repository>
+		    <id>NexusRepo</id>
+		    <url>http://44.192.55.163:8081/repository/batch18d-repo-release/</url>
+		</repository>
+ </distributionManagement>
 
     
     <build>
