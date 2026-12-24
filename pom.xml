@@ -21,7 +21,7 @@
         <url>http://44.222.157.28:8081/repository/batch18d-release/</url>
     </repository>
 	<repository>
-        <id>batch18d-snapshot</id>
+        <id>batch18d-release</id>
         <name>Nexus snapshot Repository</name>
         <url>http://44.222.157.28:8081/repository/batch18d-snapshot/</url>
     </repository>
